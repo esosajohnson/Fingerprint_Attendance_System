@@ -82,17 +82,16 @@ This system automates attendance management by replacing manual processes with b
 
 ---
 
-## 💡 Inspiration
+## 💡 Credits and What I Changed
 
-This project was inspired by [this video by Arnov Sharma (Electronic Clinic)](https://www.youtube.com/watch?v=4pQtER8PShw&t=506s), which demonstrated how to create a fingerprint attendance system using an ESP32 and PHP backend.
+This project is based on [this video by Arnov Sharma (Electronic Clinic)](https://www.youtube.com/watch?v=4pQtER8PShw&t=506s), which builds a fingerprint attendance system using an ESP32 and a PHP backend. The PHP server scripts and the database schema come from that project and were used unmodified.
 
-I extended the concept by:
-- Rebuilding it with the **Arduino UNO R4 WiFi** for better compatibility and stability.
-- Designing a more modular and scalable codebase.
-- Implementing a cleaner OLED UI and Wi-Fi management logic.
-- Structuring the backend with a richer PHP interface and database management.
+My work:
+- Ported the firmware from the ESP32 to the **Arduino UNO R4 WiFi**, which required switching to `WiFiS3` and `ArduinoHttpClient`, because the original `HTTPClient` library only supports ESP32.
+- Modified the C++ firmware for the new board.
+- Wired and soldered the R307 sensor (UART) and OLED display (I2C), and ran the full system end to end on a local XAMPP server.
 
-Big thanks to Arnov Sharma and the maker community for sharing such great tutorials!
+Thanks to Arnov Sharma and the maker community for the original tutorial.
 
 ---
 
